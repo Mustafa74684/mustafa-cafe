@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fodiee Webstie</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script defer src="main.js"></script>
+</head>
+
+<body>
+
+  <!-- header part -->
+  <header>
+    <nav class="navbar flex between wrapper">
+      <a href="#" class="logo">Mustafa's Cafe</a>
+
+      <!-- desktop menu -->
+      <ul class="navlist flex gap-3">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">service</a></li>
+        <li><a href="#">about us</a></li>
+        <li><a href="#">contacts</a></li>
+      </ul>
+
+      <div class="desktop-action flex gap-2">
+        <a href="#" class="cart-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-value">0</span>
+        </a>
+
+        <a href="#" class="btn">
+          sign in &nbsp;
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+
+        <a href="#" class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+
+      <!-- mobile menu -->
+      <ul class="mobile-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">service</a></li>
+        <li><a href="#">about us</a></li>
+        <li><a href="#">contacts</a></li>
+        <li>
+          <a href="#" class="btn">
+            sign in &nbsp;
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- section part -->
+  <main>
+
+    <section>
+      <div class="hero-section flex wrapper gap-4">
+
+        <div class="content">
+          <h1>
+            Enjoy Your <br>
+            Delicious <span>Food</span>
+          </h1>
+
+          <p class="para">
+            we will fill your tummy with delicous<br>
+            food with fast delivery
+          </p>
+
+          <div class="flex gap-2">
+            <a href="#" class="btn">order now</a>
+
+            <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="image-container">
+          <img src="images/Gemini_Generated_Image_4wf21j4wf21j4wf2.png" alt="">
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top">
+        <div class="text-center">
+          <h5>Our service</h5>
+          <h2>How Does it Work</h2>
+        </div>
+
+        <div class="flex text-center mt-4 gap-4">
+          <div class="service-card">
+            <div class="image-container">
+              <img src="images/easy-to-order.png" alt="">
+            </div>
+            <h3>Easy To Order</h3>
+            <p>You only need a few steps in ordering food</p>
+          </div>
+
+          <div class="service-card">
+            <div class="image-container">
+              <img src="images/best-quality.png" alt="">
+            </div>
+            <h3>Best Quality</h3>
+            <p>Not only fast for us in quality is also number one.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="image-container">
+              <img src="images/fast-delivery.png" alt="">
+            </div>
+            <h3>fast delivery</h3>
+            <p>Delivery that is always on-time even faster.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top">
+        <div class="text-center">
+          <h5>Our Menu</h5>
+          <h2>The Most Popular</h2>
+        </div>
+<!-- order cards here -->
+        <div class="card-list text-center flex mt-4 gap-2">
+          <!-- <div class="order-card">
+            <div class="card-image">
+              <img src="images/burger.png">
+            </div>
+            <h4>beef burger</h4>
+            <h4 class="price">$500</h4>
+            <a href="#" class="btn">add to cart</a>
+          </div> -->
+          
+        <!-- </div> -->
+      </div>
+
+      <!-- cart table -->
+      <div class="cart-tab">
+        <h3>Your cart</h3>
+        <div class="cart-list">
+          <!-- <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="images/burger.png">
+            </div>
+            <div>
+              <h4>Beef Burger</h4>
+              <h4 class="item-total"> $500 </h4>
+            </div class="flex">
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-minus"></i>
+
+            </a>
+            <h4 class="quantity-value">1</h4>
+            <a href="#" class="quantity-btn">
+              <i class="fa-solid fa-plus"></i>
+            </a>
+
+
+
+          </div> -->
+          <div class="total-container">
+            <h4>total:</h4>
+            <h4 class="cart-total">$0.00</h4>
+          </div>
+
+          <div class="btn-continer flex gap-2">
+            <a href="#" class="btn close-btn">Close</a>
+            <a href="#" class="btn">check out</a>
+          </div>
+        </div>
+      </div>
+    </section> 
+
+    <section>
+      <div class="wrapper p-top flex gap-3">
+
+        <div class="image-container">
+          <img src="images/delivery-boy-with-phone.png" alt="">
+        </div>
+
+        <div class="content">
+          <h5>Our Reviews</h5>
+          <h2>What They Say?</h2>
+
+          <div class="review-container">
+
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper mt-4">
+
+                <div class="swiper-slide">
+                  <div class="flex gap-2">
+                    <div class="profile">
+                      <img src="images/Screenshot 2026-01-11 033620.png" alt="">
+                    </div>
+                    <div>
+                      <h4>Asim Abbasi</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="para">
+                    Foodie is the best. Besides the many delicious meals,
+                    the service is also very good, especially very fast delivery.
+                    I highly recommend Foodie to you.
+                  </p>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="flex gap-2">
+                    <div class="profile">
+                      <img src="images/Screenshot 2026-01-11 035348.png" alt="">
+                    </div>
+                    <div>
+                      <h4>Muhammad Yasir</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="para">
+                    Fresh ingredients, creative menu, and warm service
+                    make this spot a hidden gem.
+                  </p>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="flex gap-2">
+                    <div class="profile">
+                      <img src="images/Screenshot 2026-01-11 040202.png" alt="">
+                    </div>
+                    <div>
+                      <h4>Mohid Haider</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="para">
+                    I ordered food, but the staff from Mustafa Cafe ate my food and also kept my money. After that,they started calling me Chippa Sahib .
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="flex between">
+              <a href="#" class="arrow" id="prev"><i class="fa-solid fa-arrow-left"></i></a>
+              <a href="#" class="arrow" id="next"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top">
+        <div class="app container flex between">
+          <div class="image-container">
+            <img src="images/mobile-app.png">
+          </div>
+          <div class="content">
+            <h5>Our Application</h5>
+            <h2>Simple Way to<br> Order Your Food</h2>
+            <p class="para">Discover food where and whenever<br>
+              and get your food delivery quickly.
+            </p>
+            <a href="#" class="btn">Get The App</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="wrapper p-top">
+        <div class="text-center">
+          <h5>Our Subscribe</h5>
+          <h2>Subscribe to our Newsletter</h2>
+          <p class="para m-auto">
+            We recommend you to subscribe our newspaper, drop your email below to get daily update about us.
+          </p>
+          <label class="input-container flex m-auto mt-4">
+            <input type="email" name="email" id="email" placeholder="enter your email adress" autocomplete="off">
+            <a href="#" class="btn">subscribe</a>
+          </label>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <!-- footer part -->
+  <footer>
+    <div class="footer-container flex">
+      <div class="flex wrapper ">
+        <div class="footer wrapper">
+          <a href="#" class="logo">Mustafa's Cafe</a>
+          <p class="para">
+            we will fill your tummy with delicous<br>
+            food with fast delivery
+          </p>
+          <div class="flex gap-2">
+
+
+            <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+    </div>
+
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+</body>
+
+</html>
